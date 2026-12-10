@@ -1,50 +1,33 @@
-<h1 align="center">Hi, I'm Daniel Liu 👋</h1>
-<p align="center">
-  <strong>Full Stack Developer | UI/UX Designer | iOS Developer</strong><br>
-  <em>BCompSc (Hons) @ University of Technology Sydney</em>
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=d4n1elliu"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=d4n1elliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=d4n1elliu&mode=dark&v=2026-11-11" width="100%" alt="Daniel Liu's pixel studio" />
+</picture></a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/daniel-liu-987b27252"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:DL56386994@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.daniel-liu.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=about.me&logoColor=white" alt="Portfolio"></a>
-</p>
+<sub>The window shows the weather in Sydney right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
----
+<a href="https://github.com/d4n1elliu">GitHub</a> · <a href="https://danielliu3.work@gmail.com">Website</a>
 
-### About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=d4n1elliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=d4n1elliu&mode=dark&v=2026-11-11" width="100%" alt="About Daniel Liu: Full Stack Developer | React, TypeScript, ASP.NET Core and Swift | Final-year CS (Honours) at UTS" />
+</picture>
 
-I am a software developer focused on building clean, responsive and user centric digital experiences. Currently, I am expanding my expertise in mobile ecosystems and fullstack architecture while seeking **Software Engineering Internships**.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=d4n1elliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=d4n1elliu&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
 
-* **Current Focus:** Learning **.NET** for backend development.
-* **Web Tech:** Building scalable apps with **React, Typescript, ASP.NET and PostgreSQL**.
-* **Creative Side:** Leveraging **Blender** and **Figma** for 3D design and UI prototyping.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=d4n1elliu&title=%3E+Projects&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=d4n1elliu&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
 
----
+<a href="https://github.com/d4n1elliu/Soleri"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=0&r=Soleri&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=0&r=Soleri&mode=dark&v=2026-11-11" width="49%" alt="Soleri: A personal dashboard that turns your Spotify listening history into clear visual insights." /></picture></a> <a href="https://github.com/d4n1elliu/Dine-N-Dash"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=1&r=Dine-N-Dash&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=1&r=Dine-N-Dash&mode=dark&v=2026-11-11" width="49%" alt="Dine-N-Dash: A online restaurant searching and reservation service." /></picture></a>
+<a href="https://github.com/d4n1elliu/portfolio-analytics-platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=2&r=portfolio-analytics-platform&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=2&r=portfolio-analytics-platform&mode=dark&v=2026-11-11" width="49%" alt="portfolio-analytics-platform: Internal portfolio analytics platform for investment teams. Real-time holdings, performance reporting and role-based access. " /></picture></a> <a href="https://github.com/d4n1elliu/MemeSOL"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=3&r=MemeSOL&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=d4n1elliu&i=3&r=MemeSOL&mode=dark&v=2026-11-11" width="49%" alt="MemeSOL: Custom memecoin cryptocurrency app" /></picture></a>
 
-### Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=d4n1elliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=d4n1elliu&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-#### Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,js,ts,nextjs" alt="Frontend Stack" />
-</p>
-
-#### Backend & Cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,postgres,nodejs,azure,docker" alt="Backend Stack" />
-</p>
-
-#### Mobile Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=swift,firebase" alt="Mobile Stack" />
-</p>
-
-#### Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,py,java,cs,c,cpp" alt="Languages" />
-</p>
-
-#### Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,blender,unity," alt="Tools" />
-</p>
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=d4n1elliu">GitSkins</a></sub>
