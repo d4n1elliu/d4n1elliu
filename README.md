@@ -1,5 +1,5 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=d4n1elliu"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=d4n1elliu&mode=light&v=2026-12-11&t=1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=d4n1elliu&mode=light&v=2026-11-11&t=1" />
   <img src="https://www.gitskins.com/api/section/pixel-room?username=d4n1elliu&mode=dark&v=2026-11-11" width="100%" alt="Daniel Liu's pixel studio" />
 </picture></a>
 
